@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "If you use this data or code, please cite the paper."
+title: "Rules for How Language Models Forget Facts During Training"
+authors:
+  - family-names: "Rosić"
+    given-names: "Vuk"
+date-released: 2026-11-27
+doi: 10.5281/zenodo.24575889
+url: "https://github.com/Open-Superintelligence-Lab/llm-forgetting-rules"
+license: MIT
+type: dataset
